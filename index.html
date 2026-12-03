@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desenhe sua arquitetura de dados · Ednei Mendes</title>
+  <meta name="description" content="Escolha Databricks, Fabric, BigQuery ou AWS e veja uma arquitetura medalhão desenhada para o seu caso." />
+</head>
+<body>
+  <div class="solo-bar">
+    <a href="https://edneimendes.com.br/" class="solo-home">Ednei Mendes</a>
+    <a href="https://github.com/edneismendes/arquiteto-dados-ia" class="solo-home">GitHub</a>
+    <div class="lang" role="group" aria-label="Idioma"><button data-lang="pt">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
+  </div>
+  <div id="panel-arch" class="panel open" role="dialog" aria-modal="true" aria-labelledby="archTitle">
+      <div class="wrap">
+        <h2 class="big" id="archTitle" data-i18n="arch.title"></h2>
+        <p class="lead" data-i18n="arch.sub"></p>
+        <form id="archForm" class="arch-form">
+          <fieldset class="opt"><legend data-i18n="arch.q.provider"></legend>
+            <label class="chip"><input type="radio" name="provider" value="databricks" checked /><span>Databricks</span></label>
+            <label class="chip"><input type="radio" name="provider" value="fabric" /><span>Microsoft Fabric</span></label>
+            <label class="chip"><input type="radio" name="provider" value="bigquery" /><span>Google BigQuery</span></label>
+            <label class="chip"><input type="radio" name="provider" value="aws" /><span>AWS</span></label>
+          </fieldset>
+          <fieldset class="opt"><legend data-i18n="arch.q.sources"></legend>
+            <label class="chip"><input type="checkbox" name="src" value="db" checked /><span data-i18n="arch.src.db"></span></label>
+            <label class="chip"><input type="checkbox" name="src" value="api" checked /><span data-i18n="arch.src.api"></span></label>
+            <label class="chip"><input type="checkbox" name="src" value="files" /><span data-i18n="arch.src.files"></span></label>
+            <label class="chip"><input type="checkbox" name="src" value="stream" /><span data-i18n="arch.src.stream"></span></label>
+          </fieldset>
+          <fieldset class="opt"><legend data-i18n="arch.q.latency"></legend>
+            <label class="chip"><input type="radio" name="latency" value="batch" checked /><span data-i18n="arch.lat.batch"></span></label>
+            <label class="chip"><input type="radio" name="latency" value="rt" /><span data-i18n="arch.lat.rt"></span></label>
+            <label class="chip"><input type="radio" name="latency" value="both" /><span data-i18n="arch.lat.both"></span></label>
+          </fieldset>
+          <fieldset class="opt"><legend data-i18n="arch.q.out"></legend>
+            <label class="chip"><input type="checkbox" name="out" value="bi" checked /><span data-i18n="arch.out.bi"></span></label>
+            <label class="chip"><input type="checkbox" name="out" value="ml" checked /><span data-i18n="arch.out.ml"></span></label>
+            <label class="chip"><input type="checkbox" name="out" value="genai" /><span data-i18n="arch.out.genai"></span></label>
+            <label class="chip"><input type="checkbox" name="out" value="gov" /><span data-i18n="arch.out.gov"></span></label>
+          </fieldset>
+        </form>
+        <div id="archDiagram" class="arch-diagram" aria-live="polite"></div>
+        <div class="arch-notes">
+          <h3 data-i18n="arch.design"></h3>
+          <ul id="archNotes"></ul>
+          <button id="archAi" type="button" class="ai-btn" data-i18n="arch.ai"></button>
+          <div id="archAnswer" class="answer" aria-live="polite"></div>
+          <p class="demo" data-i18n="arch.disclaimer"></p>
+        </div>
+      </div>
+    </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
