@@ -1,0 +1,1 @@
+Add an entry to `CATALOG` in `src/architect.js` with the same keys as the others (`ingest_batch`, `ingest_stream`, `bronze`, `silver`, `gold`, `transform`, `bi`, `ml`, `genai`, `orchestration`, `governance`, `quality`, `cicd`, `observability`), then add a radio button in `index.html` with the new `value`. Keep product names accurate and link vendor docs in your pull request.
